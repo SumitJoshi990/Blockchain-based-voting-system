@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Voting Dashboard</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+  <h2>Welcome, <span id="username-display" style="color: #f39c12;"></span>!</h2>
+  
+  <!-- Voting Section -->
+  <div id="voting-section">
+    <h3>Cast Your Vote</h3>
+    <p>Select your candidate from the list below.</p>
+    <select id="candidate">
+      <option value="">-- Select Candidate --</option>
+    </select>
+    <button onclick="vote()">Cast Vote</button>
+  </div>
+  
+  <hr style="border-color: #555; margin: 20px 0;">
+  
+  <button onclick="logout()" class="logout">Logout</button>
+</div>
+
+<!-- Shared scripts -->
+<script src="storage.js"></script>
+<script src="user.js"></script>
+
+</body>
+</html>

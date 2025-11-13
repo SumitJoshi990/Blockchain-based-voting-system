@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Blockchain Voting System - Login</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="container">
+  <h1>🗳 Blockchain Voting</h1>
+  <p style="color: #ccc; margin-top: -10px; margin-bottom: 20px;">Please log in or register to continue</p>
+
+  <!-- Top Tabs -->
+  <div class="tab-switch">
+    <div class="tab-btn active" onclick="switchTab('user')">User</div>
+    <div class="tab-btn" onclick="switchTab('admin')">Admin</div>
+  </div>
+
+  <!-- USER SECTION -->
+  <div id="user" class="section active">
+    
+    <!-- Login Fields -->
+    <div id="login-fields">
+      <h2 id="user-title">User Login</h2>
+      <input type="text" id="login-username" placeholder="Username">
+      <input type="password" id="login-password" placeholder="Password">
+      <button onclick="login()">Login</button>
+      <div class="toggle-btn" onclick="toggleUserMode()">Don't have an account? Register</div>
+    </div>
+
+    <!-- Registration Fields -->
+    <div id="register-fields" style="display:none;">
+      <h2>User Registration</h2>
+      <input type="text" id="reg-username" placeholder="New Username">
+      <input type="password" id="reg-password" placeholder="New Password">
+      <button onclick="register()">Register</button>
+      <div class="toggle-btn" onclick="toggleUserMode()">Already have an account? Login</div>
+    </div>
+  </div>
+
+  <!-- ADMIN SECTION -->
+  <div id="admin" class="section">
+    <h2>Admin Login</h2>
+    <input type="text" id="admin-username" placeholder="Admin Username">
+    <input type="password" id="admin-password" placeholder="Admin Password">
+    <button onclick="adminLogin()">Login as Admin</button>
+  </div>
+
+</div>
+
+<!-- Shared scripts -->
+<script src="storage.js"></script>
+<script src="main.js"></script>
+
+</body>
+</html>
